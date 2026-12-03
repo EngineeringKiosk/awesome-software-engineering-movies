@@ -55,17 +55,17 @@
  },
  "ratings": {
   "youtube": {
-   "likeCount": 115423,
-   "refreshedAt": "2026-11-08T12:52:01Z"
+   "likeCount": 115427,
+   "refreshedAt": "2026-12-03T05:57:04Z"
   },
   "imdb": {
    "averageRating": 7.6,
-   "numVotes": 13758,
-   "refreshedAt": "2026-11-02T14:18:27Z"
+   "numVotes": 13762,
+   "refreshedAt": "2026-12-03T05:57:04Z"
   }
  },
  "views": {
-  "youtube": 6936207
+  "youtube": 6940799
  },
  "image": "images/free-to-play.jpg"
 }

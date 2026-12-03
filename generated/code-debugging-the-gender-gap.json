@@ -28,17 +28,17 @@
  },
  "ratings": {
   "youtube": {
-   "likeCount": 64,
-   "refreshedAt": "2026-11-08T12:52:01Z"
+   "likeCount": 69,
+   "refreshedAt": "2026-12-03T05:57:04Z"
   },
   "imdb": {
    "averageRating": 6.1,
    "numVotes": 337,
-   "refreshedAt": "2026-11-02T14:18:27Z"
+   "refreshedAt": "2026-12-03T05:57:04Z"
   }
  },
  "views": {
-  "youtube": 8425
+  "youtube": 8737
  },
  "image": "images/code-debugging-the-gender-gap.jpg"
 }

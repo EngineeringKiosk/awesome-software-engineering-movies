@@ -29,17 +29,17 @@
  },
  "ratings": {
   "youtube": {
-   "likeCount": 37326,
-   "refreshedAt": "2026-11-08T12:52:01Z"
+   "likeCount": 37505,
+   "refreshedAt": "2026-12-03T05:57:04Z"
   },
   "imdb": {
-   "averageRating": 8.4,
-   "numVotes": 13,
-   "refreshedAt": "2026-11-02T14:18:27Z"
+   "averageRating": 8.3,
+   "numVotes": 14,
+   "refreshedAt": "2026-12-03T05:57:04Z"
   }
  },
  "views": {
-  "youtube": 1305612
+  "youtube": 1328373
  },
  "image": "images/python-the-documentary.jpg"
 }
