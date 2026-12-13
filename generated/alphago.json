@@ -30,8 +30,8 @@
  },
  "ratings": {
   "youtube": {
-   "likeCount": 333349,
-   "refreshedAt": "2026-12-03T05:57:04Z"
+   "likeCount": 333660,
+   "refreshedAt": "2026-12-13T10:38:14Z"
   },
   "imdb": {
    "averageRating": 7.8,
@@ -40,7 +40,7 @@
   }
  },
  "views": {
-  "youtube": 38633240
+  "youtube": 38671284
  },
  "image": "images/alphago-the-movie.jpg"
 }
